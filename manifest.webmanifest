@@ -1,0 +1,17 @@
+{
+  "name": "川麻命运轮盘 · 66+6",
+  "short_name": "川麻轮盘",
+  "description": "实体川麻局四人同步抽卡：66+6 规则池、高卡保底、锦鲤/霉蛋与刮刮彩蛋",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#04110f",
+  "theme_color": "#071b18",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
